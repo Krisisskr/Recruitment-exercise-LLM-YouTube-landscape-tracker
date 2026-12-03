@@ -1,6 +1,15 @@
 {
-  "last_updated": "2026-12-02T05:18:37.833024Z",
+  "last_updated": "2026-12-03T09:43:39.268529Z",
   "videos": [
+    {
+      "video_id": "qDpU-JsDfz4",
+      "title": "DeepMind Just Showed Us What AI Was Made For",
+      "channel_name": "Two Minute Papers",
+      "published_at": "2026-12-02T09:36:15Z",
+      "url": "https://www.youtube.com/watch?v=qDpU-JsDfz4",
+      "transcript_preview": "Imagine a hurricane suddenly changing direction. An entire city we thought was safe is now suddenly in danger. If we had a tool that allowed us to peer into the future, that could save thousands and thousands of lives. When rivers burst their banks or wildfires are threatening cities, every minute w...",
+      "ai_summary": "[Summary API error]"
+    },
     {
       "video_id": "u6UYsl-KEoc",
       "title": "DeepMind’s New AI Just Changed The AI Race",
@@ -8,15 +17,6 @@
       "published_at": "2026-11-27T08:42:30Z",
       "url": "https://www.youtube.com/watch?v=u6UYsl-KEoc",
       "transcript_preview": "DeepMind has been a bit behind on AI assistants, but apparently they got their mojo back because they have been dropping AI systems like nobody's business. I tried Gemini Argon a few weeks ago and the results were not that great. So then they say here is Gemini Hydrogen. I gave it very difficult sci...",
-      "ai_summary": "[Summary API error]"
-    },
-    {
-      "video_id": "hwWlEuI359w",
-      "title": "Claude AI’s Biggest Math Breakthrough Has A Problem.",
-      "channel_name": "Two Minute Papers",
-      "published_at": "2026-11-25T09:54:23Z",
-      "url": "https://www.youtube.com/watch?v=hwWlEuI359w",
-      "transcript_preview": "This is history in the making. I cannot believe what just happened. The Reman hypothesis is a conjecture about the distribution of prime numbers. These are the building blocks of mathematics and cryptography. They seem to appear almost randomly, but we have a formula that shows how many prime number...",
       "ai_summary": "[Summary API error]"
     },
     {
