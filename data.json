@@ -1,6 +1,15 @@
 {
-  "last_updated": "2026-12-09T23:00:05.657221Z",
+  "last_updated": "2026-12-11T00:59:22.915697Z",
   "videos": [
+    {
+      "video_id": "BsfkD3cw1fU",
+      "title": "NVIDIA's AI Just Made Game Physics Insanely Fast",
+      "channel_name": "Two Minute Papers",
+      "published_at": "2026-12-10T09:22:15Z",
+      "url": "https://www.youtube.com/watch?v=BsfkD3cw1fU",
+      "transcript_preview": "I couldn't believe what I saw with this legendary work that is trying to learn how cloth moves. But here's the catch. It is given very little data. 15 garments, 56 human movements. No teacher solver, just a soup of data. You figure it out, little AI. That's it. Then you give it a new situation and t...",
+      "ai_summary": "[Summary API error]"
+    },
     {
       "video_id": "9cAkSBXcPUk",
       "title": "This Free AI Just Made AI Subscriptions Look Ridiculous",
@@ -8,15 +17,6 @@
       "published_at": "2026-12-08T14:23:44Z",
       "url": "https://www.youtube.com/watch?v=9cAkSBXcPUk",
       "transcript_preview": "For me, this is one of the year's most anticipated open weights AI releases, Qwen 4. It can code really well, write little video games and visualizations for you, and the best part is that we can own this forever for free. No subscriptions, no games with token quotas. Apparently, no one told the Qwe...",
-      "ai_summary": "[Summary API error]"
-    },
-    {
-      "video_id": "rQktQuQajV0",
-      "title": "Claude’s New Discovery Is Not What You Think",
-      "channel_name": "Two Minute Papers",
-      "published_at": "2026-12-03T09:52:34Z",
-      "url": "https://www.youtube.com/watch?v=rQktQuQajV0",
-      "transcript_preview": "I don't like talking about this, but I have to because I feel that the media headlines are completely out of control. Let's break down the timeline of what just happened. And then, of course, this is a science channel. I would like to talk about the thing that almost nobody is talking about, the res...",
       "ai_summary": "[Summary API error]"
     },
     {
