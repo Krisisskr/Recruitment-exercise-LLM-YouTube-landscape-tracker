@@ -1,6 +1,15 @@
 {
-  "last_updated": "2026-12-16T03:24:28.035514Z",
+  "last_updated": "2026-12-16T18:36:18.525508Z",
   "videos": [
+    {
+      "video_id": "WsdgTvE8N4A",
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "channel_name": "Two Minute Papers",
+      "published_at": "2026-12-16T10:26:22Z",
+      "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
+      "transcript_preview": "Yes, the new DeepSeek is here. It can do absolutely insane things like computer use. It can see what you see on the screen, use Photoshop or build a scene for you in Blender, and you can actually see what it does and how the scene evolves over time. It is incredible. This is their first model that w...",
+      "ai_summary": "[Summary API error]"
+    },
     {
       "video_id": "OvlxQGTuwow",
       "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
@@ -8,15 +17,6 @@
       "published_at": "2026-12-15T12:39:27Z",
       "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
       "transcript_preview": "Okay, Astra 6.3 is here, and the internet is having a lot of fun with it. Its visual capabilities have improved a great deal, and it's so much better than 6.2. However, it's not just sunshine and happiness, partly because 6.2 was pretty widely disliked compared to its competitors. And two, because w...",
-      "ai_summary": "[Summary API error]"
-    },
-    {
-      "video_id": "pcAHBLaR3jY",
-      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
-      "channel_name": "Two Minute Papers",
-      "published_at": "2026-12-14T08:23:10Z",
-      "url": "https://www.youtube.com/watch?v=pcAHBLaR3jY",
-      "transcript_preview": "Right now, inside your body, about 30 trillion cells are working hard to keep you alive by attaching tiny phosphate molecules to your proteins. And get this, in over 95% of the cases, we have no idea which enzyme did it. And for the first time ever, that just changed today. And holy mother of papers...",
       "ai_summary": "[Summary API error]"
     },
     {
