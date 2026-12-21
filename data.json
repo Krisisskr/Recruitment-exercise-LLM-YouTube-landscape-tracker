@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-20T14:00:17.734945Z",
+  "last_updated": "2026-12-21T17:29:10.244968Z",
   "videos": [
     {
       "video_id": "WsdgTvE8N4A",
@@ -7,8 +7,8 @@
       "channel_name": "Two Minute Papers",
       "published_at": "2026-12-16T10:26:22Z",
       "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
-      "transcript_preview": "[Supadata quota exceeded]",
-      "ai_summary": "[No transcript available]"
+      "transcript_preview": "Yes, the new DeepSeek is here. It can do absolutely insane things like computer use. It can see what you see on the screen, use Photoshop or build a scene for you in Blender, and you can actually see what it does and how the scene evolves over time. It is incredible. This is their first model that w...",
+      "ai_summary": "[Summary API error]"
     },
     {
       "video_id": "OvlxQGTuwow",
@@ -16,8 +16,8 @@
       "channel_name": "Two Minute Papers",
       "published_at": "2026-12-15T12:39:27Z",
       "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
-      "transcript_preview": "[Supadata quota exceeded]",
-      "ai_summary": "[No transcript available]"
+      "transcript_preview": "Okay, Astra 6.3 is here, and the internet is having a lot of fun with it. Its visual capabilities have improved a great deal, and it's so much better than 6.2. However, it's not just sunshine and happiness, partly because 6.2 was pretty widely disliked compared to its competitors. And two, because w...",
+      "ai_summary": "[Summary API error]"
     },
     {
       "video_id": "xHi8PUIVyoo",
@@ -25,8 +25,8 @@
       "channel_name": "Yannic Kilcher",
       "published_at": "2026-03-06T22:07:33Z",
       "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
-      "transcript_preview": "[Supadata quota exceeded]",
-      "ai_summary": "[No transcript available]"
+      "transcript_preview": "Hello. Have you ever been in a situation where you're overhearing conversation and it dawns on you this person well intended is wrong about something minuscule but important to you and duty. The universe compels you to tell them why they're wrong. Watch this. I recycle plastic because it's good for ...",
+      "ai_summary": "[Summary API error]"
     },
     {
       "video_id": "Dr6jw-WAd9E",
@@ -34,8 +34,8 @@
       "channel_name": "Yannic Kilcher",
       "published_at": "2025-12-29T03:44:20Z",
       "url": "https://www.youtube.com/watch?v=Dr6jw-WAd9E",
-      "transcript_preview": "[Supadata quota exceeded]",
-      "ai_summary": "[No transcript available]"
+      "transcript_preview": "Cool. Hello everyone. Um, as is tradition, uh, we're doing a Minecraft live stream for the holidays. Um, because it's fun. So, uh, yeah, keep in mind I am absolutely terrible at Minecraft. This is, so this is not a like, uh, a demonstration of skill or anything like this. Um, it's just, it's just fu...",
+      "ai_summary": "[Summary API error]"
     }
   ]
 }
