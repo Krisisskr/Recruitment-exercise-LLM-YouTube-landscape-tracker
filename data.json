@@ -1,6 +1,15 @@
 {
-  "last_updated": "2026-12-22T15:30:04.743677Z",
+  "last_updated": "2026-12-23T15:27:21.163012Z",
   "videos": [
+    {
+      "video_id": "DUvM458rSL4",
+      "title": "OpenAI's Million Dollar Proof Is Stranger Than You Think",
+      "channel_name": "Two Minute Papers",
+      "published_at": "2026-12-22T17:09:08Z",
+      "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
+      "transcript_preview": "How do you count something that might never end? You could search the whole universe for a billion years and still have no idea. And here, an AI tried to prove an absurd 60-year-old idea. And remarkably, it might have worked. So, this is the problem. So simple and elegant, it fits on a napkin. This ...",
+      "ai_summary": "[Summary API error]"
+    },
     {
       "video_id": "WsdgTvE8N4A",
       "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
@@ -11,12 +20,12 @@
       "ai_summary": "[Summary API error]"
     },
     {
-      "video_id": "OvlxQGTuwow",
-      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
-      "channel_name": "Two Minute Papers",
-      "published_at": "2026-12-15T12:39:27Z",
-      "url": "https://www.youtube.com/watch?v=OvlxQGTuwow",
-      "transcript_preview": "Okay, Astra 6.3 is here, and the internet is having a lot of fun with it. Its visual capabilities have improved a great deal, and it's so much better than 6.2. However, it's not just sunshine and happiness, partly because 6.2 was pretty widely disliked compared to its competitors. And two, because w...",
+      "video_id": "VkgAyJrsYdA",
+      "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
+      "channel_name": "Yannic Kilcher",
+      "published_at": "2026-12-22T20:26:15Z",
+      "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
+      "transcript_preview": "Hello there. Let's do a paper review because we haven't done one of those in a while. Actually, we've been reviewing papers on our Saturday Discord sessions almost all year uh live. So in case you are interested in, you know, staying up to date with research, we're meeting almost every Saturday on D...",
       "ai_summary": "[Summary API error]"
     },
     {
@@ -26,15 +35,6 @@
       "published_at": "2026-03-06T22:07:33Z",
       "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
       "transcript_preview": "Hello. Have you ever been in a situation where you're overhearing conversation and it dawns on you this person well intended is wrong about something minuscule but important to you and duty. The universe compels you to tell them why they're wrong. Watch this. I recycle plastic because it's good for ...",
-      "ai_summary": "[Summary API error]"
-    },
-    {
-      "video_id": "Dr6jw-WAd9E",
-      "title": "Traditional X-Mas Stream",
-      "channel_name": "Yannic Kilcher",
-      "published_at": "2025-12-29T03:44:20Z",
-      "url": "https://www.youtube.com/watch?v=Dr6jw-WAd9E",
-      "transcript_preview": "Cool. Hello everyone. Um, as is tradition, uh, we're doing a Minecraft live stream for the holidays. Um, because it's fun. So, uh, yeah, keep in mind I am absolutely terrible at Minecraft. This is, so this is not a like, uh, a demonstration of skill or anything like this. Um, it's just, it's just fu...",
       "ai_summary": "[Summary API error]"
     }
   ]
