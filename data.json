@@ -1,22 +1,22 @@
 {
-  "last_updated": "2026-12-24T15:20:33.240759Z",
+  "last_updated": "2026-12-25T15:25:20.483418Z",
   "videos": [
     {
-      "video_id": "DUvM458rSL4",
-      "title": "OpenAI Just Dropped A Million Dollar Math Bombshell",
+      "video_id": "0m_ksWy_J9c",
+      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
       "channel_name": "Two Minute Papers",
-      "published_at": "2026-12-22T17:09:08Z",
-      "url": "https://www.youtube.com/watch?v=DUvM458rSL4",
-      "transcript_preview": "How do you count something that might never end? You could search the whole universe for a billion years and still have no idea. And here, an AI tried to prove an absurd 60-year-old idea. And remarkably, it might have worked. So, this is the problem. So simple and elegant, it fits on a napkin. This ...",
+      "published_at": "2026-12-24T19:59:42Z",
+      "url": "https://www.youtube.com/watch?v=0m_ksWy_J9c",
+      "transcript_preview": "Look at this. What? This is how benchmarks are improving for DeepSeek. These are private internal benchmarks. So, that's as much as we know now. So, this is the loop. You have a better model. This starts writing faster hardware code. So, the next training run finishes faster. This can produce an eve...",
       "ai_summary": "[Summary API error]"
     },
     {
-      "video_id": "WsdgTvE8N4A",
-      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "video_id": "sv32lXG0BRQ",
+      "title": "OpenAI's AI Took On A Million Dollar Math Problem",
       "channel_name": "Two Minute Papers",
-      "published_at": "2026-12-16T10:26:22Z",
-      "url": "https://www.youtube.com/watch?v=WsdgTvE8N4A",
-      "transcript_preview": "Yes, the new DeepSeek is here. It can do absolutely insane things like computer use. It can see what you see on the screen, use Photoshop or build a scene for you in Blender, and you can actually see what it does and how the scene evolves over time. It is incredible. This is their first model that w...",
+      "published_at": "2026-12-24T16:44:59Z",
+      "url": "https://www.youtube.com/watch?v=sv32lXG0BRQ",
+      "transcript_preview": "An AI tried to prove an absurd 60-year-old idea. It might have worked. The 60-year-old mystery is how many of these seeds are there? Imagine that those seeds are light bulbs, but these light bulbs are sitting behind a frosted glass window. How many light bulbs are in there? If you see a dim glow, th...",
       "ai_summary": "[Summary API error]"
     },
     {
