@@ -1,22 +1,22 @@
 {
-  "last_updated": "2026-12-25T15:25:20.483418Z",
+  "last_updated": "2026-12-26T14:38:05.432048Z",
   "videos": [
     {
-      "video_id": "0m_ksWy_J9c",
-      "title": "DeepSeek’s New AI: This Is Where It Gets Insane",
+      "video_id": "i7cGwjQCk64",
+      "title": "DeepMind's AI Is Doing What I Always Hoped AI Would Do",
       "channel_name": "Two Minute Papers",
-      "published_at": "2026-12-24T19:59:42Z",
-      "url": "https://www.youtube.com/watch?v=0m_ksWy_J9c",
-      "transcript_preview": "Look at this. What? This is how benchmarks are improving for DeepSeek. These are private internal benchmarks. So, that's as much as we know now. So, this is the loop. You have a better model. This starts writing faster hardware code. So, the next training run finishes faster. This can produce an eve...",
+      "published_at": "2026-12-26T09:19:22Z",
+      "url": "https://www.youtube.com/watch?v=i7cGwjQCk64",
+      "transcript_preview": "In over 95% of the cases, we have no idea which enzyme did it. A kinase puts a tiny phosphate tag on the protein to give it orders. Who did it? The AI puts all 372 suspects together like a police lineup. Each suspect grabs onto the victim a bit differently. Zoom out because the real clues are far aw...",
       "ai_summary": "[Summary API error]"
     },
     {
-      "video_id": "sv32lXG0BRQ",
-      "title": "OpenAI's AI Took On A Million Dollar Math Problem",
+      "video_id": "gizPI5W0L4g",
+      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
       "channel_name": "Two Minute Papers",
-      "published_at": "2026-12-24T16:44:59Z",
-      "url": "https://www.youtube.com/watch?v=sv32lXG0BRQ",
-      "transcript_preview": "An AI tried to prove an absurd 60-year-old idea. It might have worked. The 60-year-old mystery is how many of these seeds are there? Imagine that those seeds are light bulbs, but these light bulbs are sitting behind a frosted glass window. How many light bulbs are in there? If you see a dim glow, th...",
+      "published_at": "2026-12-26T07:06:07Z",
+      "url": "https://www.youtube.com/watch?v=gizPI5W0L4g",
+      "transcript_preview": "It is supposed to stop and wait for human approval. Does it? In almost 30% of the runs, it does not. Increasing the capability by also increasing this kind of risk substantially is a bit like taking the brakes off the car to make it go faster. I don't know about that, boss. They train this system to...",
       "ai_summary": "[Summary API error]"
     },
     {
