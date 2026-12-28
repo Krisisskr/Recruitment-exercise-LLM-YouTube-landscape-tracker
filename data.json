@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27T14:59:43.962599Z",
+  "last_updated": "2026-12-28T18:26:15.133978Z",
   "videos": [
     {
       "video_id": "i7cGwjQCk64",
@@ -20,21 +20,21 @@
       "ai_summary": "[Summary API error]"
     },
     {
+      "video_id": "lLYHbagSFko",
+      "title": "Traditional X-Mas Stream",
+      "channel_name": "Yannic Kilcher",
+      "published_at": "2026-12-28T07:37:41Z",
+      "url": "https://www.youtube.com/watch?v=lLYHbagSFko",
+      "transcript_preview": "Hello. Hello. Yay. All right. I guess we first need to go here. Music off. Good. Then this seems fine. There we go. Bit more of this, I guess. And you want keys. Key binds. What's the sprint? Hold. Sneak. Hold. Sneak. Sprint. Good. Everything good? What's the OS and desktop environment here? Uh, I d...",
+      "ai_summary": "[Summary API error]"
+    },
+    {
       "video_id": "VkgAyJrsYdA",
       "title": "Native Position Reindexing for Sparse Attention [Paper Review]",
       "channel_name": "Yannic Kilcher",
       "published_at": "2026-12-22T20:26:15Z",
       "url": "https://www.youtube.com/watch?v=VkgAyJrsYdA",
       "transcript_preview": "Hello there. Let's do a paper review because we haven't done one of those in a while. Actually, we've been reviewing papers on our Saturday Discord sessions almost all year uh live. So in case you are interested in, you know, staying up to date with research, we're meeting almost every Saturday on D...",
-      "ai_summary": "[Summary API error]"
-    },
-    {
-      "video_id": "xHi8PUIVyoo",
-      "title": "I BUILT A FULLY AUTOMATIC MANSPLAINER",
-      "channel_name": "Yannic Kilcher",
-      "published_at": "2026-03-06T22:07:33Z",
-      "url": "https://www.youtube.com/watch?v=xHi8PUIVyoo",
-      "transcript_preview": "Hello. Have you ever been in a situation where you're overhearing conversation and it dawns on you this person well intended is wrong about something minuscule but important to you and duty. The universe compels you to tell them why they're wrong. Watch this. I recycle plastic because it's good for ...",
       "ai_summary": "[Summary API error]"
     }
   ]
