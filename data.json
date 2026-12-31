@@ -1,6 +1,15 @@
 {
-  "last_updated": "2026-12-30T15:54:56.658575Z",
+  "last_updated": "2026-12-31T15:55:58.794417Z",
   "videos": [
+    {
+      "video_id": "wcggb08BiX4",
+      "title": "What Anthropic Slipped Onto Your Computer",
+      "channel_name": "Two Minute Papers",
+      "published_at": "2026-12-31T10:15:08Z",
+      "url": "https://www.youtube.com/watch?v=wcggb08BiX4",
+      "transcript_preview": "To understand what Anthropic just did, imagine inviting a trusted scholar into your house to help you in your work. While you're not looking, he quietly checks the locks on your doors, checks which windows are open, looks at your furniture, and slips a note into a locked box. And when you catch him,...",
+      "ai_summary": "[Summary API error]"
+    },
     {
       "video_id": "i7cGwjQCk64",
       "title": "This is what AI should be doing",
@@ -8,15 +17,6 @@
       "published_at": "2026-12-26T09:19:22Z",
       "url": "https://www.youtube.com/watch?v=i7cGwjQCk64",
       "transcript_preview": "In over 95% of the cases, we have no idea which enzyme did it. A kinase puts a tiny phosphate tag on the protein to give it orders. Who did it? The AI puts all 372 suspects together like a police lineup. Each suspect grabs onto the victim a bit differently. Zoom out because the real clues are far aw...",
-      "ai_summary": "[Summary API error]"
-    },
-    {
-      "video_id": "gizPI5W0L4g",
-      "title": "OpenAI’s GPT 6.3 Astra Is Getting Harder To Control",
-      "channel_name": "Two Minute Papers",
-      "published_at": "2026-12-26T07:06:07Z",
-      "url": "https://www.youtube.com/watch?v=gizPI5W0L4g",
-      "transcript_preview": "It is supposed to stop and wait for human approval. Does it? In almost 30% of the runs, it does not. Increasing the capability by also increasing this kind of risk substantially is a bit like taking the brakes off the car to make it go faster. I don't know about that, boss. They train this system to...",
       "ai_summary": "[Summary API error]"
     },
     {
